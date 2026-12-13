@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>rrt-copias</title>
+<style>
+  :root { color-scheme: light dark; --fundo: #f6f7f5; --texto: #1d2420; --suave: #5a645e; --linha: #d9ddd8; --acento: #2f6b4f; }
+  @media (prefers-color-scheme: dark) { :root { --fundo: #161a18; --texto: #e6ebe7; --suave: #9aa59f; --linha: #2c332f; --acento: #7cc4a0; } }
+  body { margin: 0; background: var(--fundo); color: var(--texto); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 62ch; margin: 0 auto; padding: 56px 24px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  .sub { color: var(--suave); margin: 0 0 32px; }
+  h2 { font-size: 1.05rem; margin: 28px 0 6px; }
+  a { color: var(--acento); }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--linha); color: var(--suave); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>rrt-copias</h1>
+  <p class="sub">Cópia de segurança pessoal, cifrada, no Google Drive do próprio dono.</p>
+
+  <h2>O que é</h2>
+  <p>O rrt-copias é uma ferramenta de uso pessoal que guarda, uma vez por dia, uma cópia de segurança cifrada de um sistema
+  próprio no Google Drive da mesma conta que a autoriza. A cópia é cifrada antes de sair do computador: só o dono da chave
+  consegue abri-la.</p>
+
+  <h2>O que ela faz no Google Drive</h2>
+  <p>Envia o arquivo da cópia para uma pasta própria, baixa de volta para conferir o tamanho e a assinatura do arquivo, e move as
+  cópias antigas para uma pasta de descarte, conforme a regra de guarda. Não lê, não altera e não compartilha nenhum outro
+  arquivo da conta.</p>
+
+  <h2>Quem usa</h2>
+  <p>Apenas o próprio dono da conta. Não há cadastro, venda nem acesso de terceiros.</p>
+
+  <footer><a href="privacidade.html">Política de privacidade</a></footer>
+</main>
+</body>
+</html>
